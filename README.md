@@ -2,9 +2,7 @@
 A MCP server which is able to search the weather condition in a certain area (tempreature, relative humidity, apparent temperature, is day or night, precipitation, rain, snowfall)
 
 
-There are two versions:
-Local excution version
-Online excution version(need to upload and run on Linux first, create an url and port, copy the full url into eg.Dify mcp section, http://<server-host>:8000/mcp)
+This is an online excution version(need to upload and run on Linux first, create an url and port, copy the full url into eg.Dify mcp section, http://<server-host>:8000/mcp)
 
 
 
